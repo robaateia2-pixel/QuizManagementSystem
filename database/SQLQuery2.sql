@@ -1,0 +1,13 @@
+﻿CREATE TABLE Questions
+(
+    QuestionID INT IDENTITY(1,1) PRIMARY KEY,
+    QuizID INT NOT NULL,
+    QuestionText NVARCHAR(500) NOT NULL,
+    OptionA NVARCHAR(200) NOT NULL,
+    OptionB NVARCHAR(200) NOT NULL,
+    OptionC NVARCHAR(200) NOT NULL,
+    OptionD NVARCHAR(200) NOT NULL,
+    CorrectAnswer NVARCHAR(1) NOT NULL,
+
+    FOREIGN KEY (QuizID) REFERENCES Quizzes(QuizID)
+);

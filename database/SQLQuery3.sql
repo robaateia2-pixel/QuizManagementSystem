@@ -1,0 +1,11 @@
+﻿CREATE TABLE Results
+(
+    ResultID INT IDENTITY(1,1) PRIMARY KEY,
+    StudentID INT NOT NULL,
+    QuizID INT NOT NULL,
+    Score INT NOT NULL,
+    CompletionDate DATETIME DEFAULT GETDATE(),
+
+    FOREIGN KEY (StudentID) REFERENCES Users(UserID),
+    FOREIGN KEY (QuizID) REFERENCES Quizzes(QuizID)
+);

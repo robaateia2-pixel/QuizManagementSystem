@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="QuizManagementSystem/QuizManagementSystem.csproj" Id="36c92dab-ccda-4890-b273-e3315383a814" />
+  <Project Path="QuizManagementSystem.Tests/QuizManagementSystem.Tests.csproj" />
+</Solution>

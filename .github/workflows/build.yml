@@ -1,0 +1,29 @@
+name: Build and test
+
+# Builds the Windows Forms solution and runs the MSTest unit tests on every
+# push and pull request. The tests cover logic only (PasswordHasher,
+# QuizQuestion.CorrectIndex, StudentSession.BuildReview); they need no
+# database. This workflow has not been run until a green run appears in the
+# repository's Actions tab.
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Add MSBuild to the PATH
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Build (Release)
+        run: msbuild QuizManagementSystem.slnx /restore /p:Configuration=Release /verbosity:minimal
+
+      - name: Run unit tests
+        run: dotnet test QuizManagementSystem.Tests\bin\Release\net48\QuizManagementSystem.Tests.dll
