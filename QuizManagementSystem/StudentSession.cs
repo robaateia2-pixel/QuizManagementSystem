@@ -361,11 +361,12 @@ namespace QuizManagementSystem
         {
             return TeacherResultsForm.ScoreIsPercentage ? percent : earned;
         }
-
+        private const double ExcellentPercent = 80;
+        private const double GoodPercent = 60;
         public static string Band(double percent)
         {
-            if (percent >= 80) return "Excellent";
-            if (percent >= 60) return "Good";
+            if (percent >= ExcellentPercent) return "Excellent";
+            if (percent >= GoodPercent) return "Good";
             return "Needs Work";
         }
 
