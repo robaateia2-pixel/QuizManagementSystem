@@ -3,8 +3,7 @@ name: Build and test
 # Builds the Windows Forms solution and runs the MSTest unit tests on every
 # push and pull request. The tests cover logic only (PasswordHasher,
 # QuizQuestion.CorrectIndex, StudentSession.BuildReview); they need no
-# database. This workflow has not been run until a green run appears in the
-# repository's Actions tab.
+# database. 
 on:
   push:
     branches: [ main ]
