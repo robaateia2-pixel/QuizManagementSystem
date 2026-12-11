@@ -176,6 +176,7 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="PasswordHasher.cs" />
+    <Compile Include="PasswordRules.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="ProgressForm.Student.cs">
       <SubType>Form</SubType>
