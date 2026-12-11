@@ -4,7 +4,7 @@
     {
         public static bool IsAcceptable(string password)
         {
-            return true;   // stub: deliberately wrong for now
+            return password != null && password.Length >= 8;
         }
     }
 }
